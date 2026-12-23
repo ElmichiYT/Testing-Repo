@@ -1,6 +1,3 @@
-//reference System.Net.Requests.dll
-//reference System.Threading.ThreadPool.dll
-//reference System.Text.Encoding.Extensions.dll
 using System;
 using System.Collections.Generic;
 using System.IO;
