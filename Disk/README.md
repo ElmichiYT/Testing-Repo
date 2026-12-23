@@ -5,7 +5,7 @@ Plugin para el build **.NET 6 de MCGalaxy 1.9.5.4**. El comando `/ask <pregunta>
 ## Instalación
 
 1. Copia `AskAI.cs` a la carpeta `plugins/` de MCGalaxy.
-2. Desde el servidor ejecuta `/pcompile AskAI` y luego `/plugin load AskAI`. Si tu compilación no incluye `/pcompile`, compila el archivo contra el ensamblado de MCGalaxy y los ensamblados de referencia de .NET 6 indicados al principio de `AskAI.cs`.
+2. Desde el servidor ejecuta `/pcompile AskAI` y luego `/plugin load AskAI`. El archivo referencia `System.dll` para `System.Net` y `System.Core.dll` para `HashSet<T>`, requeridos por el compilador clásico de MCGalaxy.
 3. Edita `plugins/AskAI.properties`, completando `Endpoint` y `Model`; añade `ApiKey` si el proveedor la requiere. La clave permanece en ese archivo y no debe compartirse.
 4. Descarga y vuelve a cargar el plugin (`/plugin unload AskAI`, `/plugin load AskAI`) para aplicar la configuración.
 

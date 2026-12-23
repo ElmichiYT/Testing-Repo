@@ -1,3 +1,5 @@
+//reference System.dll
+//reference System.Core.dll
 using System;
 using System.Collections.Generic;
 using System.IO;
